@@ -1,0 +1,22 @@
+{
+  "wheel_id": 973,
+  "structure": "umbrella",
+  "slug": "melbourneeastkitchenrenovation-113",
+  "project": "kitchen-renovations-eastern-melbourne-before-you-start-d98ab891",
+  "parent_t1_ref": "melbourneeastkitchenrenovation-156",
+  "node_role": "feeder",
+  "money_target": "melbourneeastkitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations eastern melbourne before you start",
+  "intended_url": "https://sites-e470-2.web.app/kitchen-renovations-eastern-melbourne-before-you-start-d98ab891/",
+  "tier": "T2",
+  "writeback_nonce": "2471cfce1fd00d0b",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/kitchen-renovations-eastern-melbourne-myths-61c636f6c542141fb5f/",
+      "anchor": "this kitchen renovations eastern melbourne myths resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
